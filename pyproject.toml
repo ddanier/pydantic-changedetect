@@ -12,7 +12,7 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/team23/pydantic-changedetect"
+Repository = "https://github.com/ddanier/pydantic-changedetect"
 
 [dependency-groups]
 dev = [
